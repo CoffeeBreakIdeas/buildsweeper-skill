@@ -1,0 +1,4 @@
+interface:
+  display_name: "BuildSweeper MCP"
+  short_description: "Scan and clean Mac developer artifacts with BuildSweeper"
+  default_prompt: "Use $buildsweeper-mcp to scan my selected developer artifacts, show a cleanup preview, and clean only the selection I approve."
